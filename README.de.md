@@ -2,7 +2,7 @@
 
 🌐 [English](README.md) | **Deutsch**
 
-Dokumentation, Bilder und Links zu meinen parametrischen OpenSCAD-Modellen für den FDM-Druck. Die 43 Modelle sind parametrisch aufgebaut und werden im MakerWorld-Customizer eingestellt (nur die Dometic Cooker Grommet ist ein fertig druckbares Modell); die Modelle samt Druckprofilen gibt es ausschließlich auf MakerWorld.
+Dokumentation, Bilder und Links zu meinen parametrischen OpenSCAD-Modellen für den FDM-Druck. Die 45 Modelle sind parametrisch aufgebaut und werden im MakerWorld-Customizer eingestellt (nur die Dometic Cooker Grommet ist ein fertig druckbares Modell); die Modelle samt Druckprofilen gibt es ausschließlich auf MakerWorld.
 
 [![MakerWorld](https://img.shields.io/badge/MakerWorld-BetaHydri-00AE42)](https://makerworld.com/en/@BetaHydri)
 ![OpenSCAD](https://img.shields.io/badge/OpenSCAD-parametric-yellow)
@@ -16,12 +16,12 @@ Ein Klick auf das Bild oder auf **Details** öffnet die ausführliche Beschreibu
 
 ## Inhaltsverzeichnis
 
-- [Aufbewahrung und Ordnung](#aufbewahrung-und-ordnung) (16)
+- [Aufbewahrung und Ordnung](#aufbewahrung-und-ordnung) (15)
 - [Küche, Haushalt und Garten](#küche-haushalt-und-garten) (5)
 - [Haus, Möbel und Licht](#haus-möbel-und-licht) (9)
-- [Technik und Elektronik](#technik-und-elektronik) (3)
-- [Mechanik](#mechanik) (3)
-- [Camping und Outdoor](#camping-und-outdoor) (3)
+- [Technik und Elektronik](#technik-und-elektronik) (4)
+- [Mechanik](#mechanik) (4)
+- [Camping und Outdoor](#camping-und-outdoor) (4)
 - [Tier](#tier) (4)
 - [Über dieses Repository](#über-dieses-repository)
 
@@ -44,7 +44,6 @@ Ein Klick auf das Bild oder auf **Details** öffnet die ausführliche Beschreibu
 | [<img src="docs/thumbs/parametric-label-holder-generator.jpg" width="220" alt="Parametric Label Holder Generator">](models/parametric-label-holder-generator/README.de.md) | **Parametric Label Holder Generator**<br>Etikettenhalter für jede ebene Wand: Aufsteck-Clip (1–9 mm), Klebeplatte oder beides, mit Einschub-Papiertasche, gedruckter Kachel oder gravierter Schrift; ohne Support. | [Details](models/parametric-label-holder-generator/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3444426-label-holder-generator) |
 | [<img src="docs/thumbs/parametric-tool-wall.jpg" width="220" alt="Parametric Tool Wall">](models/parametric-tool-wall/README.de.md) | **Parametric Tool Wall**<br>Werkzeugwand mit Französischer Leiste im 42-mm-Raster und 16 Arten einhängbarer Halter: Rundlöcher, Sechskant-Taschen, Schlitze, V-Kerben für Zangen, Gridfinity-Schale, Haken, Stiftebecher, Stifte, Hammerhalter und mehr, in zwei Farben. | [Details](models/parametric-tool-wall/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3526950-parametric-tool-wall#profileId-4032192) |
 | [<img src="docs/thumbs/parametric-skadis-holders.jpg" width="220" alt="Parametric Skadis Holders">](models/parametric-skadis-holders/README.de.md) | **Parametric Skadis Holders**<br>Ein Customizer, sechs Halter für das IKEA-SKÅDIS-Board: Regal oder Tisch, Haken und Stifte, Aufbewahrungsbox, Becher, Werkzeughalter (rund, sechskant, Schlitz oder V-Kerbe für Zangen, wahlweise mit Boden und eingravierten Größenangaben) und ein Passungstest; druckt ohne Stützen. | [Details](models/parametric-skadis-holders/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3591819-parametric-skadis-holders#profileId-4114026) |
-| [<img src="docs/thumbs/parametric-broom-holder.jpg" width="220" alt="Parametric Broom Holder">](models/parametric-broom-holder/README.de.md) | **Parametric Broom Holder**<br>Federnder Wandhalter für Besen-, Mopp- und Werkzeugstiele von 15 bis 30 mm: steife PETG-Hebel an TPU-Federgelenken mit weichen Sterngriffen, in einem Stück aus PETG und TPU ohne Stützen gedruckt; Schrauben oder Kleben. | [Details](models/parametric-broom-holder/README.de.md)<br>MakerWorld: folgt |
 
 ## Küche, Haushalt und Garten
 
@@ -76,6 +75,7 @@ Ein Klick auf das Bild oder auf **Details** öffnet die ausführliche Beschreibu
 | [<img src="docs/thumbs/parametric-cable-clip-generator.jpg" width="220" alt="Parametric Cable Clip Generator">](models/parametric-cable-clip-generator/README.de.md) | **Parametric Cable Clip Generator**<br>Einrast-Kabelclips für 1 bis 10 Kabel zum Kleben, Schrauben, mit Magneten oder für die Tischkante. | [Details](models/parametric-cable-clip-generator/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3435533-parametric-cable-clip-generator) |
 | [<img src="docs/thumbs/parametric-din-rail-adapter.jpg" width="220" alt="Parametric DIN-Rail Adapter">](models/parametric-din-rail-adapter/README.de.md) | **Parametric DIN-Rail Adapter**<br>Montageplatte für DIN-Hutschienen mit Snap-on- oder Slide-on-Clip und flexiblem Lochbild. | [Details](models/parametric-din-rail-adapter/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3113271-parametric-din-rail-adapter-top-hat-rail) |
 | [<img src="docs/thumbs/parametric-cable-management-box.jpg" width="220" alt="Parametric Cable Management Box">](models/parametric-cable-management-box/README.de.md) | **Parametric Cable Management Box**<br>Box, die eine Steckdosenleiste samt Steckern versteckt: einrastende Kabelgates im rautenförmigen Sitz, Lüftungsdeckel mit Reibungssitz, automatische Teilung in bettgroße Segmente für P2S, H2C und A1 mini, zwei Farben. | [Details](models/parametric-cable-management-box/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3512557-cable-management-box#profileId-4013773) |
+| [<img src="docs/thumbs/parametric-wago-holders.jpg" width="220" alt="Parametric WAGO + Shelly Junction Boxes and Terminal Holders">](models/parametric-wago-holders/README.de.md) | **Parametric WAGO + Shelly Junction Boxes and Terminal Holders**<br>Boxen und Halter für WAGO-Installationsklemmen (29 Gehäusegrößen für 68 Artikelnummern) und Shelly-Relais: liegende, stehende oder Stern-Anordnung, Kabeleinführungen mit gedruckten Verschraubungen und TPU-Dichtungen, Text auf Deckel und Wand, Ohren, Magnete und DIN-Schienen-Adapter; ohne Stützen. | [Details](models/parametric-wago-holders/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3676307-parametric-wago-terminal-holders-junction-boxes) |
 
 ## Mechanik
 
@@ -84,6 +84,7 @@ Ein Klick auf das Bild oder auf **Details** öffnet die ausführliche Beschreibu
 | [<img src="docs/thumbs/parametric-bearing-generator.jpg" width="220" alt="Parametric Print-in-Place Bearing Generator">](models/parametric-bearing-generator/README.de.md) | **Parametric Print-in-Place Bearing Generator**<br>Print-in-Place-Lager: Rillenlager, Zylinderrollenlager, Zahnradlager und Axiallager-Kit, montiert gedruckt. | [Details](models/parametric-bearing-generator/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3166631-parametric-print-in-place-bearing-generator) |
 | [<img src="docs/thumbs/parametric-hinge-designer.jpg" width="220" alt="Parametric Print-in-Place Hinge Designer">](models/parametric-hinge-designer/README.de.md) | **Parametric Print-in-Place Hinge Designer**<br>Print-in-Place-Scharnier, flach und ohne Stützen gedruckt, mit frei definierbarem Lochbild. | [Details](models/parametric-hinge-designer/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3160240-parametric-print-in-place-hinge-generator) |
 | [<img src="docs/thumbs/parametric-spring-generator.jpg" width="220" alt="Parametric Spring Generator">](models/parametric-spring-generator/README.de.md) | **Parametric Spring Generator**<br>Vier Federtypen: Serpentine, Druckfeder, Blattfeder und Spiralfeder mit flexiblen Befestigungen. | [Details](models/parametric-spring-generator/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3188130-parametric-springs-with-flexible-mounting-options) |
+| [<img src="docs/thumbs/parametric-hose-clamp.jpg" width="220" alt="Parametric Hose Clamp">](models/parametric-hose-clamp/README.de.md) | **Parametric Hose Clamp**<br>Gedruckte Kabelbinder-Schlauchschelle, einmalig oder wiederverwendbar mit Löse-Lasche: ein Teil, ohne Stützen, jeder Schlauch von 20 bis 110 mm, Band 3 bis 25 mm breit, Größe und Zähne für deinen Schlauch berechnet. | [Details](models/parametric-hose-clamp/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3531754-parametric-hose-clamp) |
 
 ## Camping und Outdoor
 
@@ -92,6 +93,7 @@ Ein Klick auf das Bild oder auf **Details** öffnet die ausführliche Beschreibu
 | [<img src="docs/thumbs/parametric-airpump-adapters.jpg" width="220" alt="Parametric Airpump Adapters">](models/parametric-airpump-adapters/README.de.md) | **Parametric Airpump Adapters**<br>Pumpenschlauch-Adapter mit zur Probe passendem Gewinde und Kegel, Stufenkegel, Stopfen oder Kugelnadel-Ventilenden für SUP, Boot, Zelt und Luftmatratze; sieben Voreinstellungen oder freie Maße. | [Details](models/parametric-airpump-adapters/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3525378-parametric-airpump-adapters#profileId-4030222) |
 | [<img src="docs/thumbs/dometic-cooker-grommet.jpg" width="220" alt="Dometic Cooker Grommet">](models/dometic-cooker-grommet/README.de.md) | **Dometic Cooker Grommet**<br>Weiche TPU-Rost-Abstandshalter, die in den Rost eines Dometic-Wohnmobilkochers einrasten und das Klappern verhindern; fertig druckbares Modell (Remix). | [Details](models/dometic-cooker-grommet/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3515779-dometic-cooker-grommet#profileId-4018201) |
 | [<img src="docs/thumbs/parametric-drain-adapters.jpg" width="220" alt="Parametric Drain Adapters">](models/parametric-drain-adapters/README.de.md) | **Parametric Drain Adapters**<br>Schlauchtüllen und Rohrmuffen mit O-Ring-Nut in jeder metrischen oder Zoll-Größe: Reduzierstücke, Verlängerungen, Bögen von 5 bis 120°, Y- und T-Stücke, Kappen und Stopfen für Wohnmobil- und Campingabläufe in ASA. | [Details](models/parametric-drain-adapters/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3549013-parametric-drain-adapters#profileId-4060145) |
+| [<img src="docs/thumbs/sliding-door-stopper.jpg" width="220" alt="Sliding Door Stopper">](models/sliding-door-stopper/README.de.md) | **Sliding Door Stopper**<br>Weicher TPU-Stopper für die untere Führungsschiene einer Kastenwagen-Schiebetür: Rampen an beiden Enden und ein Loch mit Rampen, in dem die Türrolle stehen bleibt, jede Länge, Breite, Höhe und Lochgröße, 100 % Infill, ohne Stützen. | [Details](models/sliding-door-stopper/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3682602-van-sliding-door-stopper#profileId-4229141) |
 ## Tier
 
 | Vorschau | Modell | Links |

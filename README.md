@@ -2,7 +2,7 @@
 
 🌐 **English** | [Deutsch](README.de.md)
 
-Documentation, images and links for my parametric OpenSCAD models for FDM printing. All 43 models are parametric and are configured in the MakerWorld Customizer (only the Dometic Cooker Grommet is a ready-made print model); the models including print profiles are available exclusively on MakerWorld.
+Documentation, images and links for my parametric OpenSCAD models for FDM printing. All 45 models are parametric and are configured in the MakerWorld Customizer (only the Dometic Cooker Grommet is a ready-made print model); the models including print profiles are available exclusively on MakerWorld.
 
 [![MakerWorld](https://img.shields.io/badge/MakerWorld-BetaHydri-00AE42)](https://makerworld.com/en/@BetaHydri)
 ![OpenSCAD](https://img.shields.io/badge/OpenSCAD-parametric-yellow)
@@ -16,12 +16,12 @@ Click the image or **Details** to open the full description with options, varian
 
 ## Table of contents
 
-- [Storage and organization](#storage-and-organization) (16)
+- [Storage and organization](#storage-and-organization) (15)
 - [Kitchen, household and garden](#kitchen-household-and-garden) (5)
 - [Home, furniture and lighting](#home-furniture-and-lighting) (9)
-- [Technology and electronics](#technology-and-electronics) (3)
-- [Mechanics](#mechanics) (3)
-- [Camping and outdoor](#camping-and-outdoor) (3)
+- [Technology and electronics](#technology-and-electronics) (4)
+- [Mechanics](#mechanics) (4)
+- [Camping and outdoor](#camping-and-outdoor) (4)
 - [Pets](#pets) (4)
 - [About this repository](#about-this-repository)
 
@@ -44,7 +44,6 @@ Click the image or **Details** to open the full description with options, varian
 | [<img src="docs/thumbs/parametric-label-holder-generator.jpg" width="220" alt="Parametric Label Holder Generator">](models/parametric-label-holder-generator/README.md) | **Parametric Label Holder Generator**<br>Label holders for any flat wall: snap-on clip (1–9 mm), glue-on plate or both, with slide-in paper pocket, printed tile or engraved text; no supports. | [Details](models/parametric-label-holder-generator/README.md)<br>[MakerWorld](https://makerworld.com/en/models/3444426-label-holder-generator) |
 | [<img src="docs/thumbs/parametric-tool-wall.jpg" width="220" alt="Parametric Tool Wall">](models/parametric-tool-wall/README.md) | **Parametric Tool Wall**<br>French-cleat wall plate on a 42 mm grid with 16 types of hang-on holders: round holes, hex pockets, slots, V-notch pockets for pliers, Gridfinity tray, hooks, pen cup, pegs, hammer holder and more, in two colours. | [Details](models/parametric-tool-wall/README.md)<br>[MakerWorld](https://makerworld.com/en/models/3526950-parametric-tool-wall#profileId-4032192) |
 | [<img src="docs/thumbs/parametric-skadis-holders.jpg" width="220" alt="Parametric Skadis Holders">](models/parametric-skadis-holders/README.md) | **Parametric Skadis Holders**<br>One Customizer, six holders for the IKEA SKÅDIS board: shelf or table, hooks and pegs, storage bin, cup, tool holder (round, hexagon, slot or V-notch for pliers, optional floor and engraved labels) and a fit test; prints without supports. | [Details](models/parametric-skadis-holders/README.md)<br>[MakerWorld](https://makerworld.com/en/models/3591819-parametric-skadis-holders#profileId-4114026) |
-| [<img src="docs/thumbs/parametric-broom-holder.jpg" width="220" alt="Parametric Broom Holder">](models/parametric-broom-holder/README.md) | **Parametric Broom Holder**<br>Spring wall holder for broom, mop and tool handles from 15 to 30 mm: stiff PETG levers on TPU spring hinges with soft star grips, printed in one piece in PETG and TPU without supports; screws or adhesive. | [Details](models/parametric-broom-holder/README.md)<br>MakerWorld: coming soon |
 
 ## Kitchen, household and garden
 
@@ -76,6 +75,7 @@ Click the image or **Details** to open the full description with options, varian
 | [<img src="docs/thumbs/parametric-cable-clip-generator.jpg" width="220" alt="Parametric Cable Clip Generator">](models/parametric-cable-clip-generator/README.md) | **Parametric Cable Clip Generator**<br>Snap-in cable clips for 1 to 10 cables, for gluing, screwing, with magnets or for the table edge. | [Details](models/parametric-cable-clip-generator/README.md)<br>[MakerWorld](https://makerworld.com/en/models/3435533-parametric-cable-clip-generator) |
 | [<img src="docs/thumbs/parametric-din-rail-adapter.jpg" width="220" alt="Parametric DIN-Rail Adapter">](models/parametric-din-rail-adapter/README.md) | **Parametric DIN-Rail Adapter**<br>Mounting plate for DIN top-hat rails with snap-on or slide-on clip and flexible hole pattern. | [Details](models/parametric-din-rail-adapter/README.md)<br>[MakerWorld](https://makerworld.com/en/models/3113271-parametric-din-rail-adapter-top-hat-rail) |
 | [<img src="docs/thumbs/parametric-cable-management-box.jpg" width="220" alt="Parametric Cable Management Box">](models/parametric-cable-management-box/README.md) | **Parametric Cable Management Box**<br>Box that hides a power strip with its plugs: snap-in cable gates in a diamond-shaped seat, friction-fit vented lid, automatic split into bed-sized segments for P2S, H2C and A1 mini, two colours. | [Details](models/parametric-cable-management-box/README.md)<br>[MakerWorld](https://makerworld.com/en/models/3512557-cable-management-box#profileId-4013773) |
+| [<img src="docs/thumbs/parametric-wago-holders.jpg" width="220" alt="Parametric WAGO + Shelly Junction Boxes and Terminal Holders">](models/parametric-wago-holders/README.md) | **Parametric WAGO + Shelly Junction Boxes and Terminal Holders**<br>Boxes and holders for WAGO installation terminals (29 housing sizes for 68 article numbers) and Shelly relays: lying, standing or star layouts, cable entries with printed glands and TPU seals, text on lid and wall, ears, magnets and a DIN rail adapter; no supports. | [Details](models/parametric-wago-holders/README.md)<br>[MakerWorld](https://makerworld.com/en/models/3676307-parametric-wago-terminal-holders-junction-boxes) |
 
 ## Mechanics
 
@@ -84,6 +84,7 @@ Click the image or **Details** to open the full description with options, varian
 | [<img src="docs/thumbs/parametric-bearing-generator.jpg" width="220" alt="Parametric Print-in-Place Bearing Generator">](models/parametric-bearing-generator/README.md) | **Parametric Print-in-Place Bearing Generator**<br>Print-in-place bearings: deep-groove, cylindrical roller, gear bearing and thrust bearing kit, printed assembled. | [Details](models/parametric-bearing-generator/README.md)<br>[MakerWorld](https://makerworld.com/en/models/3166631-parametric-print-in-place-bearing-generator) |
 | [<img src="docs/thumbs/parametric-hinge-designer.jpg" width="220" alt="Parametric Print-in-Place Hinge Designer">](models/parametric-hinge-designer/README.md) | **Parametric Print-in-Place Hinge Designer**<br>Print-in-place hinge, printed flat without supports, with freely definable hole pattern. | [Details](models/parametric-hinge-designer/README.md)<br>[MakerWorld](https://makerworld.com/en/models/3160240-parametric-print-in-place-hinge-generator) |
 | [<img src="docs/thumbs/parametric-spring-generator.jpg" width="220" alt="Parametric Spring Generator">](models/parametric-spring-generator/README.md) | **Parametric Spring Generator**<br>Four spring types: serpentine, compression, leaf and spiral spring with flexible mounts. | [Details](models/parametric-spring-generator/README.md)<br>[MakerWorld](https://makerworld.com/en/models/3188130-parametric-springs-with-flexible-mounting-options) |
+| [<img src="docs/thumbs/parametric-hose-clamp.jpg" width="220" alt="Parametric Hose Clamp">](models/parametric-hose-clamp/README.md) | **Parametric Hose Clamp**<br>Printed zip-tie hose clamp, single use or reusable with a release tab: one part, no supports, any hose from 20 to 110 mm, band 3 to 25 mm wide, size and teeth calculated for your hose. | [Details](models/parametric-hose-clamp/README.md)<br>[MakerWorld](https://makerworld.com/en/models/3531754-parametric-hose-clamp) |
 
 ## Camping and outdoor
 
@@ -92,6 +93,7 @@ Click the image or **Details** to open the full description with options, varian
 | [<img src="docs/thumbs/parametric-airpump-adapters.jpg" width="220" alt="Parametric Airpump Adapters">](models/parametric-airpump-adapters/README.md) | **Parametric Airpump Adapters**<br>Pump hose adapters with a thread matched to your sample and cone, stepped cone, plug or ball-needle valve ends for SUP, boat, tent and air bed; seven presets or custom sizes. | [Details](models/parametric-airpump-adapters/README.md)<br>[MakerWorld](https://makerworld.com/en/models/3525378-parametric-airpump-adapters#profileId-4030222) |
 | [<img src="docs/thumbs/dometic-cooker-grommet.jpg" width="220" alt="Dometic Cooker Grommet">](models/dometic-cooker-grommet/README.md) | **Dometic Cooker Grommet**<br>Soft TPU grate spacers that snap into a Dometic camper-van cooker grate and stop it rattling; ready-made print model (remix). | [Details](models/dometic-cooker-grommet/README.md)<br>[MakerWorld](https://makerworld.com/en/models/3515779-dometic-cooker-grommet#profileId-4018201) |
 | [<img src="docs/thumbs/parametric-drain-adapters.jpg" width="220" alt="Parametric Drain Adapters">](models/parametric-drain-adapters/README.md) | **Parametric Drain Adapters**<br>Hose barbs and pipe sockets with O-ring groove in any metric or inch size: reducers, extensions, elbows from 5 to 120°, Y and T pieces, caps and plugs for motorhome and camping drains in ASA. | [Details](models/parametric-drain-adapters/README.md)<br>[MakerWorld](https://makerworld.com/en/models/3549013-parametric-drain-adapters#profileId-4060145) |
+| [<img src="docs/thumbs/sliding-door-stopper.jpg" width="220" alt="Sliding Door Stopper">](models/sliding-door-stopper/README.md) | **Sliding Door Stopper**<br>Soft TPU stopper for the lower guide rail of a van sliding door: ramps at both ends and a hole with ramps that holds the door roller, any length, width, height and hole size, 100 % infill, no supports. | [Details](models/sliding-door-stopper/README.md)<br>[MakerWorld](https://makerworld.com/en/models/3682602-van-sliding-door-stopper#profileId-4229141) |
 ## Pets
 
 | Preview | Model | Links |
