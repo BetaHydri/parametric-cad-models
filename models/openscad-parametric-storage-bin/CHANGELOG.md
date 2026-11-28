@@ -9,6 +9,23 @@ folgt [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- Beschriftung der Front (Abschnitt „Label on the Front“): ein oder zwei
+  Textzeilen in fünf Stilen (aus, erhaben, graviert, erhaben in zweiter Farbe,
+  bündig in zweiter Farbe) mit Schrift, Größe je Zeile, Ausrichtung, Tiefe und
+  Randabstand (`label_style`, `label_text`, `label_text2`, `label_font`,
+  `label_size`, `label_size2`, `label_align`, `label_vpos`, `label_depth`,
+  `label_margin`). Der Text bleibt immer innerhalb der Frontfläche, wird bei
+  Bedarf verkleinert und unter 4 mm Buchstabenhöhe weggelassen.
+- Rillen und Text: Die Rillen enden nur knapp um die Buchstaben (1,2 mm je
+  Zeile); der Stapelrand bleibt unberührt.
+- Farben `col_bin` und `col_label` für die zweifarbigen Stile.
+- Druckerpresets `A1` und `A1 mini`; Plattenmodule für den MakerWorld-
+  Customizer: Der Behälter liegt in der Plattenmitte und wird auf den druckbaren
+  Bereich (Bett minus 6 mm Rand je Seite) begrenzt; beim P1S bleibt die Ecke
+  vorne links frei.
+
 ### Changed
 
 - Dieses Repository enthält nur noch Dokumentation und Bilder. Modell- und

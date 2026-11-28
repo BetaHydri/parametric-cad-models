@@ -5,12 +5,12 @@
 🌐 **English** | [Deutsch](README.de.md)
 
 Parametric open-front storage bin for FDM printing: low front wall, diagonally
-sloping side walls, optionally stackable and with vertical grooves on the outer
-walls – all in the MakerWorld Customizer.
+sloping side walls, optionally stackable, with vertical grooves on the outer
+walls and your own text on the front – all in the MakerWorld Customizer.
 
 [![MakerWorld](https://img.shields.io/badge/MakerWorld-Model-00AE42)](https://makerworld.com/en/models/2867878-stackable-parametric-open-front-storage-bin)
 ![OpenSCAD](https://img.shields.io/badge/OpenSCAD-parametric-yellow)
-![Bambu Lab](https://img.shields.io/badge/Bambu%20Lab-P1S%20%7C%20P2S%20%7C%20H2C%20%7C%20H2D-green)
+![Bambu Lab](https://img.shields.io/badge/Bambu%20Lab-P1S%20%7C%20P2S%20%7C%20A1%20%7C%20A1%20mini%20%7C%20H2C%20%7C%20H2D-green)
 ![Print files](https://img.shields.io/badge/Print%20files-MakerWorld%20only-blue)
 
 > **The model with all print profiles is available exclusively on MakerWorld:**
@@ -22,14 +22,15 @@ The **Parametric Open-Front Storage Bin** is a bin you reach into from the
 front: the front wall is low, and the side walls slope diagonally down toward
 the front. You freely set width, depth, height, front wall height and chamfer
 length. Optionally, the bin gets a stacking rim that engages the underside of
-the next bin, and vertical grooves on the outer walls. It prints flat on the
-bed and needs no supports.
+the next bin, vertical grooves on the outer walls and your own text on the
+front. It prints flat on the bed and needs no supports.
 
 ## Table of Contents
 
 - [The Problem](#the-problem)
 - [The Idea](#the-idea)
 - [Highlights](#highlights)
+- [Text on the Front](#text-on-the-front)
 - [Parametric Options](#parametric-options)
 - [Design](#design)
 - [Variants](#variants)
@@ -69,7 +70,8 @@ model.
 ## Highlights
 
 - **Free dimensions:** `width` and `depth` from 40 to 500 mm, `height` from 20
-  to 500 mm, automatically limited to the build volume of the selected printer.
+  to 500 mm, automatically limited to the printable area of the selected
+  printer.
 - **Open front with angled chamfer:** `front_height` sets the low front wall,
   `chamfer_len` the length of the diagonal chamfer on the side walls
   (0 = vertical step).
@@ -78,14 +80,48 @@ model.
   interior stays unchanged.
 - **Groove texture:** vertical grooves on the outer walls in three profiles
   (rectangular, V-shaped, rounded), distributed symmetrically per wall.
-- **Printer presets:** `P1S`, `P2S`, `H2C`, `H2D` and `Custom` with your own
-  build volume.
+- **Your own text on the front:** one or two lines, raised, engraved or in a
+  second colour (raised or flush). The text always stays inside the front
+  face and works together with the grooves and the stacking rim.
+- **Printer presets:** `P1S`, `P2S`, `A1`, `A1 mini`, `H2C`, `H2D` and a custom
+  bed size. The bin is always placed in the middle of the print plate and kept
+  inside the printable area.
 - **Chamfer on the bottom edge** (`bottom_chamfer`) against elephant's foot.
 - **Print-friendly:** one body, flat on the bed, no supports.
 - **Robust inputs:** wall, floor, chamfer length and groove depth are limited
   so that nothing cuts through.
 
 ![Several bins in different sizes with title and function icons](images/06_titel-uebersicht.jpg)
+
+## Text on the Front
+
+New in the Customizer: the section **Label on the Front** puts your own text on
+the low front wall, for example "Screws" and "M4" on two lines.
+
+![Two bins: left with engraved text, right with raised text in a second colour](images/09_beschriftung.jpg)
+
+| Style (`label_style`) | Result | Filaments |
+|---|---|---|
+| Off | No text (default) | 1 |
+| Raised text | Letters stand out of the front wall | 1 |
+| Engraved text | Letters are cut into the front wall | 1 |
+| Raised text in a second colour | Coloured letters stand out of the wall | 2 |
+| Flush text in a second colour | Coloured letters sit level in the wall, smooth surface | 2 |
+
+- **Two lines, own font and size:** the second line is optional. A size of 0
+  means automatic: as large as fits.
+- **Never over the edge:** the text is kept inside the front face with a free
+  margin (`label_margin`, 3 mm by default). A long text is made smaller
+  automatically; below 4 mm letter height it is left out and the preview shows
+  a red warning.
+- **With grooves:** the groove texture stops only a little around the letters
+  (about 1.2 mm per line) and continues above, below and beside the text.
+- **With stacking:** the text sits on the low front wall only, so the lip and
+  the recess are not affected.
+- **Wall stays strong:** engraved and flush text leave at least 0.8 mm
+  (flush: 0.6 mm) of solid wall behind the letters.
+- **Two colours:** the letters are a separate object in the text colour, so
+  Bambu Studio assigns the second filament.
 
 ## Parametric Options
 
@@ -95,13 +131,18 @@ The names correspond to the model's Customizer parameters.
 
 | Parameter | Meaning | Default | Range / Unit |
 |---|---|---|---|
-| `printer` | Preset: `P1S`, `P2S`, `H2C`, `H2D` or `Custom` | `H2D` | Selection |
-| `max_build_x` | Build volume X, only with `Custom` | 350 | 100–500 mm |
-| `max_build_y` | Build volume Y, only with `Custom` | 320 | 100–500 mm |
-| `max_build_z` | Build volume Z, only with `Custom` | 325 | 100–500 mm |
+| `printer` | Your printer: `P1S / P1P / X1 / X1C`, `P2S`, `A1`, `A1 mini`, `H2C`, `H2D` or `Custom bed size` | `H2D` | Selection |
+| `max_build_x` | Bed width X, only with `Custom bed size` | 350 | 100–500 mm |
+| `max_build_y` | Bed depth Y, only with `Custom bed size` | 320 | 100–500 mm |
+| `max_build_z` | Print height Z, only with `Custom bed size` | 325 | 100–500 mm |
 
-The presets set the following build volumes (X × Y × Z): `P1S` and `P2S`
-256 × 256 × 256 mm, `H2C` 330 × 320 × 325 mm, `H2D` 350 × 320 × 325 mm.
+The bin is limited to the printable area of the chosen printer (bed minus 6 mm
+margin per side): `A1 mini` 168 × 168 × 180 mm, `A1`, `P1S` and `P2S`
+244 × 244 × 256 mm, `H2C` 288 × 308 × 320 mm, `H2D` 338 × 308 × 320 mm; with
+`Custom bed size` bed X and Y minus 12 mm. On the P1S the front-left corner
+(12 × 22 mm) stays free. Choose the **same printer in the bed menu of the
+MakerWorld preview**: the Customizer cannot read that choice. In the export the
+bin sits in the middle of the plate.
 
 ### Outer Dimensions
 
@@ -132,6 +173,28 @@ The presets set the following build volumes (X × Y × Z): `P1S` and `P2S`
 | `stackable` | Lip on top and recess on the bottom | 0 | 0 = Off, 1 = On |
 | `stack_lip_h` | Height of the lip or depth of the recess | 3.0 | 1.0–8.0 mm, step 0.1 |
 | `stack_clearance` | Clearance between lip and recess per side | 0.2 | 0.1–0.6 mm, step 0.05 |
+
+### Label on the Front
+
+| Parameter | Meaning | Default | Range / Unit |
+|---|---|---|---|
+| `label_style` | Text style | off | Off, Raised, Engraved, Raised in a second colour, Flush in a second colour |
+| `label_text` | First line | Screws | Text |
+| `label_text2` | Second line, may stay empty | M4 | Text |
+| `label_font` | Font | Liberation Sans Bold | Font |
+| `label_size` | Letter height of line 1, 0 = automatic (at most 12 mm) | 0 | 0–30 mm, step 0.5 |
+| `label_size2` | Letter height of line 2, 0 = 70 % of line 1 | 0 | 0–30 mm, step 0.5 |
+| `label_align` | Left, centre or right on the front face | center | Selection |
+| `label_vpos` | Top, middle or bottom on the front face | middle | Selection |
+| `label_depth` | How far letters stand out or are cut in | 0.8 | 0.4–2.0 mm, step 0.2 |
+| `label_margin` | Free space between text and every edge of the front face | 3 | 2.5–10 mm, step 0.5 |
+
+### Colours
+
+| Parameter | Meaning | Default | Range / Unit |
+|---|---|---|---|
+| `col_bin` | Colour of the bin | #c9d3dc | Colour |
+| `col_label` | Colour of the text (two-colour styles) | #c0392b | Colour |
 
 ### Cosmetics
 
@@ -174,7 +237,7 @@ All inputs first pass through a limiter. The internal values result from this:
 
 | Quantity | Formula / Rule |
 |---|---|
-| Width, depth, height | min(input, printer build volume) per axis |
+| Width, depth, height | min(input, printable area of the printer) per axis; raised letters count towards the depth |
 | Front wall height | min(`front_height`, height − 5) |
 | Chamfer length | between 0 and `depth` − `wall` |
 | Wall thickness | min(`wall`, min(width, depth) / 2 − 1); at least 3.0 with stacking rim |
@@ -221,6 +284,16 @@ of the `stack_lip_h` default, you need a floor thickness of at least 3.4 mm.
   extrusion. This avoids the OpenSCAD abort caused by too many elements.
 - **Chamfer on the bottom edge:** Four triangular prisms cut off the lower
   outer edge.
+- **Front label:** each text line is fitted to the free width, then both lines
+  are scaled together to the free height; the finished letters are clipped to
+  the safe area of the front face, so no letter can reach the edge. Raised
+  letters are united with the wall, engraved letters are subtracted, and for
+  two colours the wall gets a pocket that the second-colour letters fill.
+- **Smooth patch around the text:** with grooves on, every text line gets its
+  own smooth patch, 1.2 mm around the real outline of the letters (hull of the
+  line), so the grooves run right up to the text for any font.
+- **Plate placement:** the bin is centred on the plate as a group, including
+  raised letters; on the P1S the front-left corner stays free.
 
 ```mermaid
 flowchart LR
@@ -282,8 +355,8 @@ other values.
 
 The reference profiles are created for the **Bambu Lab P2S** with **Bambu PETG
 Basic**. The model was additionally tested with Bambu PLA Basic on the H2D. It
-can also be printed on the P1S and H2C; via the presets, the model limits the
-dimensions to the build volume.
+can also be printed on the P1S, A1, A1 mini and H2C; via the presets, the model
+limits the dimensions to the printable area.
 
 | Setting | Recommendation |
 |---|---|
@@ -303,6 +376,9 @@ dimensions to the build volume.
 - The clearance `stack_clearance` (0.2 mm per side) depends on the printer: if
   the stack fits too loosely, reduce it; if it jams, increase it.
 - Grooves print cleanly at 0.20 mm layer height without supports.
+- Letters smaller than about 4 mm do not print cleanly with a 0.4 mm nozzle,
+  which is why the text is left out below that size. For two-colour text use a
+  second filament.
 - The images in this repository partly show grooves with the default
   `relief_count` = 240; on small bins, a lower count often looks calmer.
 
@@ -322,6 +398,8 @@ dimensions to the build volume.
   contents remain reachable from the front.
 - **Kitchen and crafts:** Spices, pens, beads or sewing supplies.
 - **Color coding:** Bins in different colors for different contents.
+- **Labelled bins:** "Screws M4", "Nuts", "Cables" on the front wall – raised,
+  engraved or in a second colour.
 
 ![Workshop scene with several filled bins](images/02_werkstatt-szene.jpg)
 
@@ -329,7 +407,11 @@ dimensions to the build volume.
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| Bin is smaller than set | Dimensions are limited to the preset's build volume | Choose a suitable preset or `Custom` with a larger build volume |
+| Bin is smaller than set | Dimensions are limited to the printable area of the chosen printer | Choose a suitable printer or `Custom bed size` with a larger bed |
+| Text is missing | It would be smaller than 4 mm letter height on the front face (red warning in the preview) | Shorten the text, make the bin wider or the front wall higher, or reduce `label_margin` |
+| Text is smaller than set | The text is reduced automatically so that it fits the front face | Make the bin wider or the front wall higher |
+| Text has no second colour | A one-colour style is selected | Choose "Raised text in a second colour" or "Flush text in a second colour" and use a second filament |
+| Bin is not in the middle of the plate | The printer in the bed menu differs from the `printer` parameter | Choose the same printer in both places |
 | `front_height` has no effect | Value is limited to `height` − 5 | Increase `height` or reduce `front_height` |
 | Chamfer is missing | `chamfer_len` is 0 | Increase `chamfer_len` |
 | Chamfer is shorter than set | Value is limited to `depth` − `wall` | Increase `depth` |
@@ -352,7 +434,9 @@ another spot, until the lip became purely rectangular and the recess was
 shortened to the lip length. In early June 2026, the groove texture with three
 profiles and the minimum wall of 3.0 mm for the stacking rim followed. In early
 August 2026, the six reference variants with profiles for the P2S and the studio
-and scene images were created.
+and scene images were created. In late November 2026, the front label (raised,
+engraved, two-colour and flush, two lines), the printer presets A1 and A1 mini
+and the placement in the middle of the plate followed.
 
 The images in this repository are renderings of the model geometry or scene
 images derived from them; what lies in the bins and the workshop setting are

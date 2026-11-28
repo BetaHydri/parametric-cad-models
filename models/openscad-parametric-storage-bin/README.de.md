@@ -5,12 +5,13 @@
 🌐 [English](README.md) | **Deutsch**
 
 Parametrischer, vorne offener Aufbewahrungsbehälter für den FDM-Druck: niedrige
-Frontwand, diagonal abfallende Seitenwände, optional stapelbar und mit
-senkrechten Rillen an den Außenwänden – alles im MakerWorld-Customizer.
+Frontwand, diagonal abfallende Seitenwände, optional stapelbar, mit
+senkrechten Rillen an den Außenwänden und mit deinem eigenen Text auf der
+Front – alles im MakerWorld-Customizer.
 
 [![MakerWorld](https://img.shields.io/badge/MakerWorld-Modell-00AE42)](https://makerworld.com/en/models/2867878-stackable-parametric-open-front-storage-bin)
 ![OpenSCAD](https://img.shields.io/badge/OpenSCAD-parametric-yellow)
-![Bambu Lab](https://img.shields.io/badge/Bambu%20Lab-P1S%20%7C%20P2S%20%7C%20H2C%20%7C%20H2D-green)
+![Bambu Lab](https://img.shields.io/badge/Bambu%20Lab-P1S%20%7C%20P2S%20%7C%20A1%20%7C%20A1%20mini%20%7C%20H2C%20%7C%20H2D-green)
 ![Print files](https://img.shields.io/badge/Print%20files-MakerWorld%20only-blue)
 
 > **Das Modell mit allen Druckprofilen gibt es ausschließlich auf MakerWorld:**
@@ -22,14 +23,16 @@ Der **Parametric Open-Front Storage Bin** ist ein Behälter, in den du von vorne
 greifst: Die Frontwand ist niedrig, die Seitenwände fallen diagonal zur Front
 hin ab. Breite, Tiefe, Höhe, Frontwandhöhe und Länge der Fase stellst du frei
 ein. Optional bekommt der Behälter einen Stapelrand, der in die Unterseite des
-nächsten Behälters greift, und senkrechte Rillen an den Außenwänden. Er druckt
-flach auf dem Bett und braucht keine Stützen.
+nächsten Behälters greift, senkrechte Rillen an den Außenwänden und deinen
+eigenen Text auf der Front. Er druckt flach auf dem Bett und braucht keine
+Stützen.
 
 ## Inhaltsverzeichnis
 
 - [Das Problem](#das-problem)
 - [Die Idee](#die-idee)
 - [Highlights](#highlights)
+- [Text auf der Front](#text-auf-der-front)
 - [Parametrische Optionen](#parametrische-optionen)
 - [Konstruktion](#konstruktion)
 - [Varianten](#varianten)
@@ -66,7 +69,8 @@ Reglerkombination ergibt ein gültiges Modell.
 ## Highlights
 
 - **Freie Maße:** `width` und `depth` von 40 bis 500 mm, `height` von 20 bis
-  500 mm, automatisch auf das Bauvolumen des gewählten Druckers begrenzt.
+  500 mm, automatisch auf den druckbaren Bereich des gewählten Druckers
+  begrenzt.
 - **Offene Front mit Schrägfase:** `front_height` setzt die niedrige Frontwand,
   `chamfer_len` die Länge der diagonalen Fase an den Seitenwänden
   (0 = senkrechte Stufe).
@@ -75,14 +79,49 @@ Reglerkombination ergibt ein gültiges Modell.
   Innenraum bleibt unverändert.
 - **Rillenstruktur:** senkrechte Rillen an den Außenwänden in drei Profilen
   (rechteckig, V-förmig, gerundet), symmetrisch pro Wand verteilt.
-- **Druckerpresets:** `P1S`, `P2S`, `H2C`, `H2D` und `Custom` mit eigenem
-  Bauvolumen.
+- **Eigener Text auf der Front:** ein oder zwei Zeilen, erhaben, graviert oder
+  in einer zweiten Farbe (erhaben oder bündig). Der Text bleibt immer auf der
+  Frontfläche und arbeitet mit den Rillen und dem Stapelrand zusammen.
+- **Druckerpresets:** `P1S`, `P2S`, `A1`, `A1 mini`, `H2C`, `H2D` und eine
+  eigene Bettgröße. Der Behälter wird immer in die Mitte der Druckplatte
+  gesetzt und bleibt im druckbaren Bereich.
 - **Fase an der Unterkante** (`bottom_chamfer`) gegen den Elefantenfuß.
 - **Druckfreundlich:** ein Körper, flach auf dem Bett, ohne Stützen.
 - **Robuste Eingaben:** Wand, Boden, Fasenlänge und Rillentiefe werden
   begrenzt, damit nichts durchschneidet.
 
 ![Mehrere Behälter in verschiedenen Größen mit Titel und Funktionssymbolen](images/06_titel-uebersicht.jpg)
+
+## Text auf der Front
+
+Neu im Customizer: Der Abschnitt **Label on the Front** setzt deinen eigenen
+Text auf die niedrige Frontwand, zum Beispiel „Screws“ und „M4“ in zwei
+Zeilen.
+
+![Zwei Behälter: links mit eingravierter Schrift, rechts mit erhabener Schrift in einer zweiten Farbe](images/09_beschriftung.jpg)
+
+| Stil (`label_style`) | Ergebnis | Filamente |
+|---|---|---|
+| Off | Kein Text (Standard) | 1 |
+| Raised text | Buchstaben stehen aus der Frontwand heraus | 1 |
+| Engraved text | Buchstaben sind in die Frontwand eingeschnitten | 1 |
+| Raised text in a second colour | Farbige Buchstaben stehen aus der Wand heraus | 2 |
+| Flush text in a second colour | Farbige Buchstaben sitzen bündig in der Wand, glatte Oberfläche | 2 |
+
+- **Zwei Zeilen, eigene Schrift und Größe:** Die zweite Zeile ist optional.
+  Größe 0 bedeutet automatisch: so groß wie möglich.
+- **Nie über den Rand:** Der Text bleibt mit einem freien Rand
+  (`label_margin`, standardmäßig 3 mm) innerhalb der Frontfläche. Ein langer
+  Text wird automatisch kleiner; unter 4 mm Buchstabenhöhe wird er weggelassen,
+  und die Vorschau zeigt eine rote Warnung.
+- **Mit Rillen:** Die Rillenstruktur hört nur knapp um die Buchstaben auf
+  (etwa 1,2 mm je Zeile) und läuft über, unter und neben dem Text weiter.
+- **Mit Stapelrand:** Der Text sitzt nur auf der niedrigen Frontwand, Lippe und
+  Aussparung bleiben unberührt.
+- **Wand bleibt stabil:** Gravierter und bündiger Text lassen mindestens 0,8 mm
+  (bündig: 0,6 mm) Wand hinter den Buchstaben stehen.
+- **Zwei Farben:** Die Buchstaben sind ein eigenes Objekt in der Textfarbe,
+  Bambu Studio weist das zweite Filament zu.
 
 ## Parametrische Optionen
 
@@ -92,13 +131,18 @@ Die Namen entsprechen den Customizer-Parametern des Modells.
 
 | Parameter | Bedeutung | Standard | Bereich / Einheit |
 |---|---|---|---|
-| `printer` | Preset: `P1S`, `P2S`, `H2C`, `H2D` oder `Custom` | `H2D` | Auswahl |
-| `max_build_x` | Bauvolumen X, nur bei `Custom` | 350 | 100–500 mm |
-| `max_build_y` | Bauvolumen Y, nur bei `Custom` | 320 | 100–500 mm |
-| `max_build_z` | Bauvolumen Z, nur bei `Custom` | 325 | 100–500 mm |
+| `printer` | Dein Drucker: `P1S / P1P / X1 / X1C`, `P2S`, `A1`, `A1 mini`, `H2C`, `H2D` oder `Custom bed size` | `H2D` | Auswahl |
+| `max_build_x` | Bettbreite X, nur bei `Custom bed size` | 350 | 100–500 mm |
+| `max_build_y` | Betttiefe Y, nur bei `Custom bed size` | 320 | 100–500 mm |
+| `max_build_z` | Druckhöhe Z, nur bei `Custom bed size` | 325 | 100–500 mm |
 
-Die Presets setzen folgende Bauvolumen (X × Y × Z): `P1S` und `P2S`
-256 × 256 × 256 mm, `H2C` 330 × 320 × 325 mm, `H2D` 350 × 320 × 325 mm.
+Der Behälter wird auf den druckbaren Bereich des gewählten Druckers begrenzt
+(Bett minus 6 mm Rand je Seite): `A1 mini` 168 × 168 × 180 mm, `A1`, `P1S` und
+`P2S` 244 × 244 × 256 mm, `H2C` 288 × 308 × 320 mm, `H2D` 338 × 308 × 320 mm;
+bei `Custom bed size` Bett X und Y minus 12 mm. Beim P1S bleibt die Ecke vorne
+links (12 × 22 mm) frei. Wähle im Bettmenü der **MakerWorld-Vorschau denselben
+Drucker**: Der Customizer kann diese Auswahl nicht lesen. Im Export sitzt der
+Behälter in der Mitte der Platte.
 
 ### Außenmaße
 
@@ -129,6 +173,28 @@ Die Presets setzen folgende Bauvolumen (X × Y × Z): `P1S` und `P2S`
 | `stackable` | Lippe oben und Aussparung unten | 0 | 0 = Aus, 1 = An |
 | `stack_lip_h` | Höhe der Lippe bzw. Tiefe der Aussparung | 3,0 | 1,0–8,0 mm, Schritt 0,1 |
 | `stack_clearance` | Spiel zwischen Lippe und Aussparung je Seite | 0,2 | 0,1–0,6 mm, Schritt 0,05 |
+
+### Label on the Front (Beschriftung der Front)
+
+| Parameter | Bedeutung | Standard | Bereich / Einheit |
+|---|---|---|---|
+| `label_style` | Textstil | off | Off, Raised, Engraved, Raised in a second colour, Flush in a second colour |
+| `label_text` | Erste Zeile | Screws | Text |
+| `label_text2` | Zweite Zeile, darf leer bleiben | M4 | Text |
+| `label_font` | Schrift | Liberation Sans Bold | Schrift |
+| `label_size` | Buchstabenhöhe der Zeile 1, 0 = automatisch (höchstens 12 mm) | 0 | 0–30 mm, Schritt 0,5 |
+| `label_size2` | Buchstabenhöhe der Zeile 2, 0 = 70 % von Zeile 1 | 0 | 0–30 mm, Schritt 0,5 |
+| `label_align` | Links, Mitte oder rechts auf der Frontfläche | center | Auswahl |
+| `label_vpos` | Oben, Mitte oder unten auf der Frontfläche | middle | Auswahl |
+| `label_depth` | Wie weit die Buchstaben herausstehen oder eingeschnitten sind | 0,8 | 0,4–2,0 mm, Schritt 0,2 |
+| `label_margin` | Freier Abstand zwischen Text und jedem Rand der Frontfläche | 3 | 2,5–10 mm, Schritt 0,5 |
+
+### Colours (Farben)
+
+| Parameter | Bedeutung | Standard | Bereich / Einheit |
+|---|---|---|---|
+| `col_bin` | Farbe des Behälters | #c9d3dc | Farbe |
+| `col_label` | Farbe des Textes (Zweifarb-Stile) | #c0392b | Farbe |
 
 ### Kosmetik
 
@@ -173,7 +239,7 @@ internen Werte:
 
 | Größe | Formel / Regel |
 |---|---|
-| Breite, Tiefe, Höhe | min(Eingabe, Bauvolumen des Druckers) je Achse |
+| Breite, Tiefe, Höhe | min(Eingabe, druckbarer Bereich des Druckers) je Achse; erhabene Buchstaben zählen zur Tiefe |
 | Frontwandhöhe | min(`front_height`, Höhe − 5) |
 | Fasenlänge | zwischen 0 und `depth` − `wall` |
 | Wandstärke | min(`wall`, min(Breite, Tiefe) / 2 − 1); bei Stapelrand mindestens 3,0 |
@@ -224,6 +290,18 @@ mindestens 3,4 mm.
   Elementen.
 - **Fase an der Unterkante:** Vier dreieckige Prismen schneiden die untere
   Außenkante ab.
+- **Beschriftung der Front:** Jede Textzeile wird zuerst auf die freie Breite
+  angepasst, dann werden beide Zeilen gemeinsam auf die freie Höhe skaliert;
+  die fertigen Buchstaben werden auf den sicheren Bereich der Frontfläche
+  beschnitten, so kann kein Buchstabe den Rand erreichen. Erhabene Buchstaben
+  werden mit der Wand vereinigt, gravierte abgezogen, und bei zwei Farben
+  bekommt die Wand eine Tasche, die die Buchstaben der zweiten Farbe füllen.
+- **Glatte Fläche um den Text:** Bei aktiven Rillen bekommt jede Textzeile ihre
+  eigene glatte Fläche, 1,2 mm um den echten Umriss der Buchstaben (Hülle der
+  Zeile), sodass die Rillen bei jeder Schrift bis an den Text heranlaufen.
+- **Plattenposition:** Der Behälter wird als Gruppe mittig auf die Platte
+  gesetzt, erhabene Buchstaben eingerechnet; beim P1S bleibt die Ecke vorne
+  links frei.
 
 ```mermaid
 flowchart LR
@@ -286,8 +364,8 @@ beliebige andere Werte ein.
 
 Die Referenzprofile sind für den **Bambu Lab P2S** mit **Bambu PETG Basic**
 erstellt. Zusätzlich wurde das Modell mit Bambu PLA Basic auf dem H2D
-getestet. Es lässt sich auch auf P1S und H2C drucken; über die Presets begrenzt
-das Modell die Maße auf das Bauvolumen.
+getestet. Es lässt sich auch auf P1S, A1, A1 mini und H2C drucken; über die
+Presets begrenzt das Modell die Maße auf den druckbaren Bereich.
 
 | Einstellung | Empfehlung |
 |---|---|
@@ -308,6 +386,9 @@ das Modell die Maße auf das Bauvolumen.
 - Das Spiel `stack_clearance` (0,2 mm je Seite) hängt vom Drucker ab: Sitzt der
   Stapel zu locker, verringere es; klemmt er, erhöhe es.
 - Rillen bei 0,20 mm Layerhöhe drucken sauber ohne Stützen.
+- Buchstaben unter etwa 4 mm drucken mit einer 0,4-mm-Düse nicht sauber, darum
+  wird der Text darunter weggelassen. Für zweifarbigen Text brauchst du ein
+  zweites Filament.
 - Die Bilder in diesem Repository zeigen teils Rillen mit dem Standardwert
   `relief_count` = 240; bei kleinen Behältern wirkt eine geringere Anzahl oft
   ruhiger.
@@ -329,6 +410,8 @@ das Modell die Maße auf das Bauvolumen.
 - **Küche und Basteln:** Gewürze, Stifte, Perlen oder Nähzubehör.
 - **Farbcodierung:** Behälter in verschiedenen Farben für unterschiedliche
   Inhalte.
+- **Beschriftete Behälter:** „Screws M4“, „Muttern“, „Kabel“ auf der Frontwand –
+  erhaben, graviert oder in einer zweiten Farbe.
 
 ![Werkstattszene mit mehreren gefüllten Behältern](images/02_werkstatt-szene.jpg)
 
@@ -336,7 +419,11 @@ das Modell die Maße auf das Bauvolumen.
 
 | Symptom | Ursache | Fix |
 |---|---|---|
-| Behälter ist kleiner als eingestellt | Maße werden auf das Bauvolumen des Presets begrenzt | Passendes Preset oder `Custom` mit größerem Bauvolumen wählen |
+| Behälter ist kleiner als eingestellt | Maße werden auf den druckbaren Bereich des gewählten Druckers begrenzt | Passenden Drucker oder `Custom bed size` mit größerem Bett wählen |
+| Text fehlt | Er wäre auf der Frontfläche kleiner als 4 mm Buchstabenhöhe (rote Warnung in der Vorschau) | Text kürzen, Behälter breiter oder Frontwand höher machen oder `label_margin` verkleinern |
+| Text ist kleiner als eingestellt | Der Text wird automatisch verkleinert, damit er auf die Frontfläche passt | Behälter breiter oder Frontwand höher machen |
+| Text hat keine zweite Farbe | Ein einfarbiger Stil ist gewählt | „Raised text in a second colour“ oder „Flush text in a second colour“ wählen und ein zweites Filament nutzen |
+| Behälter liegt nicht in der Plattenmitte | Der Drucker im Bettmenü weicht vom Parameter `printer` ab | An beiden Stellen denselben Drucker wählen |
 | `front_height` wirkt nicht | Wert wird auf `height` − 5 begrenzt | `height` erhöhen oder `front_height` verringern |
 | Fase fehlt | `chamfer_len` ist 0 | `chamfer_len` erhöhen |
 | Fase wird kürzer als eingestellt | Wert wird auf `depth` − `wall` begrenzt | `depth` erhöhen |
@@ -359,7 +446,9 @@ an eine andere Stelle, bis die Lippe rein rechteckig wurde und die Aussparung
 auf die Lippenlänge verkürzt wurde. Anfang Juni 2026 folgten die Rillenstruktur
 mit drei Profilen sowie die Mindestwand von 3,0 mm für den Stapelrand. Anfang
 August 2026 entstanden die sechs Referenzvarianten mit Profilen für den P2S und
-die Studio- und Szenenbilder.
+die Studio- und Szenenbilder. Ende November 2026 folgten die Beschriftung der
+Front (erhaben, graviert, zweifarbig und bündig, zwei Zeilen), die
+Druckerpresets A1 und A1 mini und die Platzierung in der Plattenmitte.
 
 Die Bilder in diesem Repository sind Renderings der Modellgeometrie
 beziehungsweise daraus abgeleitete Szenenbilder; was in den Behältern liegt
