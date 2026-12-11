@@ -2,7 +2,7 @@
 
 🌐 [English](README.md) | **Deutsch**
 
-Dokumentation, Bilder und Links zu meinen parametrischen OpenSCAD-Modellen für den FDM-Druck. Die 45 Modelle sind parametrisch aufgebaut und werden im MakerWorld-Customizer eingestellt (nur die Dometic Cooker Grommet ist ein fertig druckbares Modell); die Modelle samt Druckprofilen gibt es ausschließlich auf MakerWorld.
+Dokumentation, Bilder und Links zu meinen parametrischen OpenSCAD-Modellen für den FDM-Druck. Die 46 Modelle sind parametrisch aufgebaut und werden im MakerWorld-Customizer eingestellt (nur die Dometic Cooker Grommet ist ein fertig druckbares Modell); die Modelle samt Druckprofilen gibt es ausschließlich auf MakerWorld.
 
 [![MakerWorld](https://img.shields.io/badge/MakerWorld-BetaHydri-00AE42)](https://makerworld.com/en/@BetaHydri)
 ![OpenSCAD](https://img.shields.io/badge/OpenSCAD-parametric-yellow)
@@ -21,7 +21,7 @@ Ein Klick auf das Bild oder auf **Details** öffnet die ausführliche Beschreibu
 - [Haus, Möbel und Licht](#haus-möbel-und-licht) (9)
 - [Technik und Elektronik](#technik-und-elektronik) (4)
 - [Mechanik](#mechanik) (4)
-- [Camping und Outdoor](#camping-und-outdoor) (4)
+- [Camping und Outdoor](#camping-und-outdoor) (5)
 - [Tier](#tier) (4)
 - [Über dieses Repository](#über-dieses-repository)
 
@@ -94,6 +94,7 @@ Ein Klick auf das Bild oder auf **Details** öffnet die ausführliche Beschreibu
 | [<img src="docs/thumbs/dometic-cooker-grommet.jpg" width="220" alt="Dometic Cooker Grommet">](models/dometic-cooker-grommet/README.de.md) | **Dometic Cooker Grommet**<br>Weiche TPU-Rost-Abstandshalter, die in den Rost eines Dometic-Wohnmobilkochers einrasten und das Klappern verhindern; fertig druckbares Modell (Remix). | [Details](models/dometic-cooker-grommet/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3515779-dometic-cooker-grommet#profileId-4018201) |
 | [<img src="docs/thumbs/parametric-drain-adapters.jpg" width="220" alt="Parametric Drain Adapters">](models/parametric-drain-adapters/README.de.md) | **Parametric Drain Adapters**<br>Schlauchtüllen und Rohrmuffen mit O-Ring-Nut in jeder metrischen oder Zoll-Größe: Reduzierstücke, Verlängerungen, Bögen von 5 bis 120°, Y- und T-Stücke, Kappen und Stopfen für Wohnmobil- und Campingabläufe in ASA. | [Details](models/parametric-drain-adapters/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3549013-parametric-drain-adapters#profileId-4060145) |
 | [<img src="docs/thumbs/sliding-door-stopper.jpg" width="220" alt="Sliding Door Stopper">](models/sliding-door-stopper/README.de.md) | **Sliding Door Stopper**<br>Weicher TPU-Stopper für die untere Führungsschiene einer Kastenwagen-Schiebetür: Rampen an beiden Enden und ein Loch mit Rampen, in dem die Türrolle stehen bleibt, jede Länge, Breite, Höhe und Lochgröße, 100 % Infill, ohne Stützen. | [Details](models/sliding-door-stopper/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3682602-van-sliding-door-stopper#profileId-4229141) |
+| [<img src="docs/thumbs/parametric-hymer-rail-system.jpg" width="220" alt="Parametric Hymer Rail Box & Hook System">](models/parametric-hymer-rail-system/README.de.md) | **Parametric Hymer Rail Box & Hook System**<br>Hängeboxen, Deckel und Haken für die HYMER-Multifunktionsschiene: einstellbare Passung, Passungs-Testteil, drei Voreinstellungen oder jede Größe, Rillenrelief und automatische Hakenzahl; die Haken lassen sich auch auf eigene Gegenstände kleben. | [Details](models/parametric-hymer-rail-system/README.de.md)<br>[MakerWorld](https://makerworld.com/en/models/3795772-parametric-hymer-rail-box-hook-system) |
 ## Tier
 
 | Vorschau | Modell | Links |
